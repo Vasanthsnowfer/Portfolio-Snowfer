@@ -1,0 +1,72 @@
+ body {
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+      
+         .navbar-brand {
+            color: #ec1010;
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+        
+        .nav-link {
+            color: white;
+            margin: 0 10px;
+            font-weight: 500;
+            position: relative;
+            margin-left: 90px;
+            
+        }
+        .nav-link:hover{
+            color: #ec1010;
+        }
+
+
+        .title {
+            font-weight: 700;
+            margin-top: 20px;
+            color: #000;
+        }
+
+        .design-card {
+            border-radius: 15px;
+            padding: 30px;
+            min-height: 200px;
+            color: white;
+            border: none;
+            height: 30%;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .design-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .design-card p {
+            font-size: 1.05rem;
+            line-height: 1.4;
+            opacity: 0.9;
+        }
+
+        #abt{
+            position: relative;
+            margin-top: 200px;
+        }
+      
+        .bg-orange { background: linear-gradient(135deg, #ff7e5f, #feb47b); }
+        .bg-purple { background: linear-gradient(135deg, #6a82fb, #fc5c7d); opacity: 0.8; } 
+        .bg-red-orange { background: linear-gradient(135deg, #e52d27, #b31217); }
+        .bg-coral { background: linear-gradient(135deg, #f85032, #e73827); }
+        .bg-pink { background: linear-gradient(135deg, #ff5f6d, #ffc371); }
+        .bg-maroon { background: linear-gradient(135deg, #8e2de2, #4a00e0); mix-blend-mode: multiply; background-color: #a34c5f; }
+        
+      
+        .card-1 { background: linear-gradient(to bottom right, #f27121, #e94057); }
+        .card-2 { background: linear-gradient(to bottom right, #8e9eab, #606c88); } 
+        .card-3 { background: linear-gradient(to bottom right, #e53935, #e35d5b); }
+        .card-4 { background: linear-gradient(to bottom right, #d31027, #ea384d); }
+        .card-5 { background: linear-gradient(to bottom right, #ec008c, #fc6767); }
+        .card-6 { background: linear-gradient(to bottom right, #804a4f, #614051); }

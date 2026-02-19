@@ -1,0 +1,58 @@
+ body {
+              background-color:rgb(242, 237, 234);
+              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         }
+        
+          .navbar-brand {
+            color: #ec1010;
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+        
+        .nav-link {
+            color: white;
+            margin: 0 10px;
+            font-weight: 500;
+            position: relative;
+            margin-left: 90px;
+            
+        }
+        .nav-link:hover{
+            color: #ec1010;
+        }
+        #ski{
+            position: relative;
+            margin-top: 200px;
+        }
+        .picture{
+            position: relative;
+            margin-top: 40px;
+        }
+        .tech-stack{
+            position: relative;
+            margin-top: 20px;
+        }
+         .tech-stack h2 {
+                font-weight: 600;
+                font-size: 1.5rem;
+         }
+
+         .tech-icon {
+                max-width: 100px;
+                height: auto;
+                filter: grayscale(40%);
+                transition: transform 0.3s ease, filter 0.3s ease;
+                 padding: 10px;
+         }
+
+
+         .tech-icon:hover {
+               transform: scale(1.2);
+               filter: grayscale(0%);
+          }
+
+
+          .fw-bold {
+               font-size: 0.9rem;
+               letter-spacing: 0.5px;
+              }
